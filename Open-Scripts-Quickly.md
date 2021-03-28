@@ -1,0 +1,1 @@
+![](https://github.com/UnitySuperEditor/SuperEditor/blob/master/Gif%20Tutorials/QuickOpenScripts.gif)
