@@ -1,7 +1,7 @@
-The Super Editor contains three modules, Hierarchy Pro, Favorite Pro and Super IDE, so the document will separate three document modules for these three modules
+Super Editor contains three modules, Super Hierarchy, Super Favorite and Super IDE, so the document will separate three document modules for these three modules
 
-Hierarchy Pro tips and tricks
+### [Super Hierarchy tips and tricks](https://github.com/UnitySuperEditor/SuperEditor/wiki)
 
-Favorite Pro tips and tricks
+### [Super Favorite tips and tricks](https://github.com/UnitySuperEditor/SuperEditor/wiki)
 
-Super IDE tips and tricks
+### [Super IDE tips and tricks](https://github.com/UnitySuperEditor/SuperEditor/wiki)
