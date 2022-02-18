@@ -1,4 +1,4 @@
-After Super Editor 2.0, a new workflow, Quick Mode, was added. This Mode can be thought of as separating the file into preview state and normal state. 
+After Super Editor 2.0, a new workflow, Quick Mode, was added. This Mode can be thought of as separating the file into **preview state and normal state**. 
 
 
 Click the file to preview and double-click the file to open as in 1.x version. Remember, **there is one and only one preview window**, and the window is marked with "^". 
