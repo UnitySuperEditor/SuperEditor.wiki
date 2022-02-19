@@ -1,0 +1,1 @@
+Super editor automatically downloaded from https://github.com/dotnet/dotnet-api-docs for XML document to your-project/Library/XmlDocs folders inside, You can always delete the XmlDocs folder if it becomes too heavy on your hard drive
